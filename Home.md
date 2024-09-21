@@ -3,6 +3,9 @@
 
 https://beamish-halva-325eb8.netlify.app/
 
+[NETFLY BA℞ = ჼetfliხ ](https://app.netlify.com/teams/barionleg/sites)
+
+
 ![image](https://github.com/user-attachments/assets/8453d152-aa76-4a27-b6f7-2ba411de6d5a)
 ![image](https://github.com/user-attachments/assets/1945a15e-348e-4114-a75c-743ded9fc979)
 ![image](https://github.com/user-attachments/assets/4730c2ae-599b-450e-9c6d-317a1b94def0)
@@ -22,3 +25,4 @@ https://ssd-api.jpl.nasa.gov/
 ![image](https://github.com/aibolem/asteroid-alert/assets/102619282/85dc5ba6-3997-4967-b9c4-b7c52767aedc)
 
 
+![nasa_logo](https://github.com/user-attachments/assets/47fa78ef-0cd4-4fee-82a3-43b5efff1f3d)
