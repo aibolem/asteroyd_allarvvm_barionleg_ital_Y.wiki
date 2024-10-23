@@ -3,6 +3,9 @@
 
 https://beamish-halva-325eb8.netlify.app/
 
+![image](https://github.com/user-attachments/assets/3fbdfdbe-e8ea-4bd4-8e91-982be99c66ce)
+
+
 [NETFLY BA℞ = ჼetfliხ ](https://app.netlify.com/teams/barionleg/sites)
 
 
