@@ -14,6 +14,9 @@ Definition av konstellationsgränser av IAU
 Kanterna på varje konstellationsgräns är segment av rektascensionmeridianer och deklinationsparalleller i det ekvatoriella koordinatsystemet i förhållande till dagjämningen B1875.0
 
 
+# Deep Star Maps
+
+
 https://svs.gsfc.nasa.gov/3895
 
 
