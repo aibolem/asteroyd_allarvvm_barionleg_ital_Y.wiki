@@ -559,43 +559,7 @@ These values will be <code class="language-plaintext highlighter-rouge">null</co
 
 <h3 id="version-10-2016-august">Version 1.0 (2016 August)</h3>
 
-<ul>
-  <li>Initial release</li>
-</ul>
 
-
-  </div>
-</div>
-</div>
-
-<footer class="site-footer">
-  <div class="footer-links">
-    <ul class="hide-for-small-only inline-list">
-      <li><a href="http://www.jpl.nasa.gov/copyrights.php">Privacy</a></li>
-      <li><a>|</a></li>
-      <li><a href="http://www.jpl.nasa.gov/imagepolicy">Image Policy</a></li>
-    </ul>
-    <ul class="show-for-small-only no-bullet">
-      <li><a href="http://www.jpl.nasa.gov/copyrights.php">Privacy</a></li>
-      <li><a href="http://www.jpl.nasa.gov/imagepolicy">Image Policy</a></li>
-    </ul>
-  </div>
-  <div class="footer-people">
-    <table id="footer-people-table" role="presentation">
-      <tr>
-        <td class="people-label text-right">Site Manager :</td>
-        <td class="text-left">Ryan Park</td>
-      </tr>
-      <tr>
-        <td class="people-label text-right">Webmaster :</td>
-        <td class="text-left">Alan Chamberlin</td>
-      </tr>
-      <tr>
-        <td class="people-label text-right">URS Clearance :</td>
-        <td class="text-left">CL#16-5242</td>
-      </tr>
-    </table>
-  </div>
 
 <!--EndFragment-->
 </body>
