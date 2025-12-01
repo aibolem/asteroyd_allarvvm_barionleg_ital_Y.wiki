@@ -29,3 +29,15 @@ https://ssd-api.jpl.nasa.gov/
 
 
 ![nasa_logo](https://github.com/user-attachments/assets/47fa78ef-0cd4-4fee-82a3-43b5efff1f3d)
+
+
+
+missed asteroids
+
+20251201
+
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/44ad3489-2bb7-4278-b0cf-c551d2a25176" />
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f3b95752-3c6c-484b-9e93-7be23b170b7d" />
