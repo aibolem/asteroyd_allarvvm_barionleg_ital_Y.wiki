@@ -1,4 +1,6 @@
-$xBA_S.A.©.A.℞.твеЛი_©AD_APi°ჼ
+[$xBA_S.A.©.A.℞.твеЛი_©AD_APi°ჼ](https://github.com/aibolem/asteroyd_allarvvm_barionleg_ital_Y/wiki/CAD_APi)
+
+CAD_APi
 
 https://ssd-api.jpl.nasa.gov/cad.api
 
